@@ -59,20 +59,3 @@ Saat menjalankan mode terminal (`main.py`), pengguna dapat memakai sejumlah peri
    python gui.py
    Membuka Mode Terminal (CLI):
    python main.py
-
-## Struktur Folder
-   Projek_VFS_Simulator/
-├── dokumentasi/                  
-│   ├── 01_analisis_kebutuhan.md
-│   ├── 02_perancangan_sistem.md
-│   ├── 03_implementasi_tahap_1.md
-│   ├── 04_implementasi_tahap_2.md
-│   └── 05_implementasi_tahap_3.md
-├── config.py                     
-├── storage.py
-├── filesystem.py                 
-├── commands.py                   
-├── gui.py                        
-├── main.py                       
-├── disk.vfs                      
-└── tampilan_awal_gui.png         
